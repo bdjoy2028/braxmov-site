@@ -1,0 +1,1217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="NovaOps Engineering Academy. An interactive software engineering training simulation developed by BraxMOV Learning Studio.">
+
+    <title>NovaOps | Engineering Academy</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+    <!-- APPLICATION HEADER -->
+
+    <header class="topbar">
+
+        <div class="brand">
+            <div class="brand-symbol" aria-hidden="true">
+                &lt;/&gt;
+            </div>
+
+            <div>
+                <span class="brand-name">NOVAOPS<span>.</span></span>
+                <span class="brand-label">ENGINEERING ACADEMY</span>
+            </div>
+        </div>
+
+        <div class="system-status">
+            <span class="status-dot" aria-hidden="true"></span>
+            Sandbox Environment
+        </div>
+
+        <div class="header-version">
+            BUILD v1.0.0
+        </div>
+
+    </header>
+
+    <div class="course-layout">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-heading">
+
+                <span class="eyebrow">DEVELOPER TRAINING</span>
+
+                <h2>Engineering Essentials</h2>
+
+                <p>Junior Developer / Mission 001</p>
+
+            </div>
+
+            <div class="progress-container">
+
+                <div class="progress-details">
+                    <span>Training progress</span>
+                    <strong id="progress-text">0%</strong>
+                </div>
+
+                <progress
+                    id="course-progress"
+                    value="0"
+                    max="100"
+                    aria-label="Training completion progress">
+                </progress>
+
+            </div>
+
+            <nav aria-label="Training modules">
+
+                <ol class="lesson-list">
+
+                    <li>
+                        <button class="lesson-link active"
+                                data-lesson="0"
+                                aria-current="step">
+                            <span class="lesson-number">00</span>
+                            Mission Briefing
+                        </button>
+                    </li>
+
+                    <li>
+                        <button class="lesson-link" data-lesson="1">
+                            <span class="lesson-number">01</span>
+                            Development Lifecycle
+                        </button>
+                    </li>
+
+                    <li>
+                        <button class="lesson-link" data-lesson="2">
+                            <span class="lesson-number">02</span>
+                            Git & Version Control
+                        </button>
+                    </li>
+
+                    <li>
+                        <button class="lesson-link" data-lesson="3">
+                            <span class="lesson-number">03</span>
+                            Debugging Lab
+                        </button>
+                    </li>
+
+                    <li>
+                        <button class="lesson-link" data-lesson="4">
+                            <span class="lesson-number">04</span>
+                            Quality Assurance
+                        </button>
+                    </li>
+
+                    <li>
+                        <button class="lesson-link" data-lesson="5">
+                            <span class="lesson-number">05</span>
+                            Final Assessment
+                        </button>
+                    </li>
+
+                    <li>
+                        <button class="lesson-link" data-lesson="6">
+                            <span class="lesson-number">06</span>
+                            Mission Complete
+                        </button>
+                    </li>
+
+                </ol>
+
+            </nav>
+
+            <div class="sidebar-footer">
+
+                <span>DESIGNED & DEVELOPED BY</span>
+
+                <strong>BraxMOV Learning Studio</strong>
+
+                <button id="reset-course"
+                        class="secondary-button">
+                    Restart Training
+                </button>
+
+            </div>
+
+        </aside>
+
+        <!-- MAIN WORKSPACE -->
+
+        <main id="main-content" tabindex="-1">
+
+            <!-- MISSION BRIEFING -->
+
+            <section class="lesson-panel"
+                     id="lesson-0"
+                     aria-labelledby="welcome-title">
+
+                <div class="hero">
+
+                    <div class="hero-content">
+
+                        <span class="eyebrow">
+                            ENGINEERING SIMULATION / 001
+                        </span>
+
+                        <h1 id="welcome-title" tabindex="-1">
+                            Think. Build.
+                            <span>Debug. Deploy.</span>
+                        </h1>
+
+                        <p class="hero-description">
+                            Welcome to NovaOps. You have joined
+                            our engineering team as a junior
+                            software developer. Your first mission:
+                            prepare a web application for release.
+                        </p>
+
+                        <button id="start-course"
+                                class="primary-button">
+                            Launch Engineering Workspace
+                            <span aria-hidden="true"> →</span>
+                        </button>
+
+                    </div>
+
+                    <div class="hero-visual" aria-hidden="true">
+
+                        <div class="code-window">
+
+                            <div class="window-bar">
+                                <span class="window-dot red"></span>
+                                <span class="window-dot yellow"></span>
+                                <span class="window-dot green"></span>
+                                <span class="window-title">
+                                    developer.sh
+                                </span>
+                            </div>
+
+                            <div class="hero-terminal">
+
+                                <p class="terminal-command">
+                                    $ initialize_training
+                                </p>
+
+                                <p>Loading engineering workspace...</p>
+
+                                <p>Checking project dependencies...</p>
+
+                                <p class="terminal-success">
+                                    ✓ Environment initialized
+                                </p>
+
+                                <p class="terminal-success">
+                                    ✓ Developer tools ready
+                                </p>
+
+                                <p class="terminal-command">
+                                    $ awaiting_developer_input
+                                    <span class="cursor">_</span>
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="course-meta">
+
+                    <div class="meta-item">
+                        <strong>10–15 min</strong>
+                        <span>Estimated duration</span>
+                    </div>
+
+                    <div class="meta-item">
+                        <strong>4 Modules</strong>
+                        <span>Engineering challenges</span>
+                    </div>
+
+                    <div class="meta-item">
+                        <strong>80%</strong>
+                        <span>Passing score</span>
+                    </div>
+
+                </div>
+
+                <div class="content-card">
+
+                    <span class="eyebrow">MISSION OBJECTIVES</span>
+
+                    <h2>What you will accomplish</h2>
+
+                    <ul class="objective-list">
+
+                        <li>
+                            Identify the major stages of the
+                            software development lifecycle.
+                        </li>
+
+                        <li>
+                            Apply basic Git commands within
+                            a simulated version control environment.
+                        </li>
+
+                        <li>
+                            Diagnose and correct a JavaScript
+                            logic error.
+                        </li>
+
+                        <li>
+                            Evaluate software against
+                            quality assurance and accessibility
+                            requirements before release.
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <div class="instruction-card">
+
+                    <h2>Training environment</h2>
+
+                    <p>
+                        Complete all four engineering challenges
+                        and pass the final assessment.
+                        You may retry activities as needed.
+                    </p>
+
+                    <p>
+                        The terminal and code editor are
+                        educational simulations. Commands do not
+                        affect your computer or any real repository.
+                        No software is deployed.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <!-- MODULE 01 -->
+
+            <section class="lesson-panel"
+                     id="lesson-1"
+                     aria-labelledby="lifecycle-title"
+                     hidden>
+
+                <div class="lesson-heading">
+
+                    <span class="eyebrow">
+                        MODULE 01 / DEVELOPMENT WORKFLOW
+                    </span>
+
+                    <h1 id="lifecycle-title" tabindex="-1">
+                        Software Development Lifecycle
+                    </h1>
+
+                    <p>
+                        Great software starts with a structured process.
+                    </p>
+
+                </div>
+
+                <div class="content-card">
+
+                    <h2>From idea to production</h2>
+
+                    <p>
+                        Software development is an iterative
+                        process. Teams frequently revisit earlier
+                        stages as requirements and feedback evolve.
+                        For this exercise, we will follow a
+                        simplified initial release workflow.
+                    </p>
+
+                    <div class="pipeline">
+
+                        <article class="pipeline-stage">
+                            <span>01</span>
+                            <h3>Requirements</h3>
+                            <p>Define the problem and user needs.</p>
+                        </article>
+
+                        <article class="pipeline-stage">
+                            <span>02</span>
+                            <h3>Design</h3>
+                            <p>Plan the architecture and interface.</p>
+                        </article>
+
+                        <article class="pipeline-stage">
+                            <span>03</span>
+                            <h3>Development</h3>
+                            <p>Implement the application features.</p>
+                        </article>
+
+                        <article class="pipeline-stage">
+                            <span>04</span>
+                            <h3>Testing</h3>
+                            <p>Validate functionality and quality.</p>
+                        </article>
+
+                        <article class="pipeline-stage">
+                            <span>05</span>
+                            <h3>Deployment</h3>
+                            <p>Release approved changes.</p>
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <div class="activity-card">
+
+                    <span class="eyebrow">ENGINEERING CHALLENGE 01</span>
+
+                    <h2>Build the release pipeline</h2>
+
+                    <div class="ticket">
+
+                        <span class="ticket-id">TASK-101</span>
+
+                        <h3>Customer Checkout Application</h3>
+
+                        <p>
+                            Your team is developing a checkout
+                            feature for an e-commerce application.
+                            Assign each stage its correct position
+                            in the simplified release workflow.
+                        </p>
+
+                    </div>
+
+                    <div class="sequence-row">
+                        <label for="stage-testing">Testing</label>
+                        <select id="stage-testing" class="stage-select"
+                                data-correct="4"></select>
+                    </div>
+
+                    <div class="sequence-row">
+                        <label for="stage-requirements">Requirements</label>
+                        <select id="stage-requirements" class="stage-select"
+                                data-correct="1"></select>
+                    </div>
+
+                    <div class="sequence-row">
+                        <label for="stage-deployment">Deployment</label>
+                        <select id="stage-deployment" class="stage-select"
+                                data-correct="5"></select>
+                    </div>
+
+                    <div class="sequence-row">
+                        <label for="stage-development">Development</label>
+                        <select id="stage-development" class="stage-select"
+                                data-correct="3"></select>
+                    </div>
+
+                    <div class="sequence-row">
+                        <label for="stage-design">Design</label>
+                        <select id="stage-design" class="stage-select"
+                                data-correct="2"></select>
+                    </div>
+
+                    <button id="check-pipeline"
+                            class="primary-button">
+                        Validate Pipeline
+                    </button>
+
+                    <div id="pipeline-feedback"
+                         class="feedback"
+                         role="status"></div>
+
+                </div>
+
+                <div class="lesson-actions">
+                    <button class="secondary-button" data-prev>
+                        Previous
+                    </button>
+
+                    <button class="primary-button" data-next>
+                        Continue →
+                    </button>
+                </div>
+
+            </section>
+
+            <!-- MODULE 02 -->
+
+            <section class="lesson-panel"
+                     id="lesson-2"
+                     aria-labelledby="git-title"
+                     hidden>
+
+                <div class="lesson-heading">
+
+                    <span class="eyebrow">
+                        MODULE 02 / VERSION CONTROL
+                    </span>
+
+                    <h1 id="git-title" tabindex="-1">
+                        Git & Version Control
+                    </h1>
+
+                    <p>
+                        Collaborate without compromising
+                        the integrity of your codebase.
+                    </p>
+
+                </div>
+
+                <div class="content-card">
+
+                    <h2>Essential Git commands</h2>
+
+                    <div class="command-reference">
+
+                        <div>
+                            <code>git status</code>
+                            <p>Inspect the working tree and staging area.</p>
+                        </div>
+
+                        <div>
+                            <code>git switch -c branch-name</code>
+                            <p>Create and switch to a new branch.</p>
+                        </div>
+
+                        <div>
+                            <code>git add filename</code>
+                            <p>Stage a file for the next commit.</p>
+                        </div>
+
+                        <div>
+                            <code>git commit -m "message"</code>
+                            <p>Record staged changes in repository history.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="activity-card">
+
+                    <span class="eyebrow">ENGINEERING CHALLENGE 02</span>
+
+                    <h2>Version Control Terminal</h2>
+
+                    <div class="ticket">
+
+                        <span class="ticket-id">TASK-102</span>
+
+                        <h3>Prepare the checkout bug fix</h3>
+
+                        <p>
+                            An existing checkout.js modification
+                            is ready to be committed. Follow the
+                            instructions below to create a feature
+                            branch and record the change.
+                        </p>
+
+                    </div>
+
+                    <ol class="task-list" id="git-tasks">
+
+                        <li id="git-task-0">
+                            Inspect the repository:
+                            <code>git status</code>
+                        </li>
+
+                        <li id="git-task-1">
+                            Create a feature branch:
+                            <code>git switch -c feature/checkout-fix</code>
+                        </li>
+
+                        <li id="git-task-2">
+                            Stage the modified file:
+                            <code>git add checkout.js</code>
+                        </li>
+
+                        <li id="git-task-3">
+                            Commit the change:
+                            <code>git commit -m "Fix checkout"</code>
+                        </li>
+
+                    </ol>
+
+                    <div class="workspace">
+
+                        <div class="window-bar">
+
+                            <span class="window-dot red"></span>
+                            <span class="window-dot yellow"></span>
+                            <span class="window-dot green"></span>
+
+                            <span class="window-title">
+                                NovaOps Terminal
+                            </span>
+
+                        </div>
+
+                        <div id="terminal-output"
+                             class="terminal-output"
+                             role="log"
+                             aria-live="polite"
+                             aria-label="Simulated terminal output"
+                             tabindex="0">
+                        </div>
+
+                        <form id="terminal-form"
+                              class="terminal-input-row">
+
+                            <label for="terminal-input">
+                                <span class="terminal-prompt">$</span>
+                                <span class="sr-only">
+                                    Enter Git command
+                                </span>
+                            </label>
+
+                            <input id="terminal-input"
+                                   type="text"
+                                   placeholder="Enter command..."
+                                   autocomplete="off"
+                                   autocapitalize="off"
+                                   spellcheck="false">
+
+                            <button class="primary-button" type="submit">
+                                Run
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                    <div class="button-group">
+
+                        <button id="git-hint"
+                                class="secondary-button">
+                            Show Hint
+                        </button>
+
+                        <button id="reset-terminal"
+                                class="secondary-button">
+                            Reset Terminal
+                        </button>
+
+                    </div>
+
+                    <div id="git-feedback"
+                         class="feedback"
+                         role="status"></div>
+
+                </div>
+
+                <div class="lesson-actions">
+
+                    <button class="secondary-button" data-prev>
+                        Previous
+                    </button>
+
+                    <button class="primary-button" data-next>
+                        Continue →
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- MODULE 03 -->
+
+            <section class="lesson-panel"
+                     id="lesson-3"
+                     aria-labelledby="debug-title"
+                     hidden>
+
+                <div class="lesson-heading">
+
+                    <span class="eyebrow">
+                        MODULE 03 / PROBLEM SOLVING
+                    </span>
+
+                    <h1 id="debug-title" tabindex="-1">
+                        Debugging & Troubleshooting
+                    </h1>
+
+                    <p>
+                        Identify the problem. Isolate the cause.
+                        Validate the solution.
+                    </p>
+
+                </div>
+
+                <div class="content-card">
+
+                    <h2>Common software errors</h2>
+
+                    <div class="feature-grid">
+
+                        <article class="feature-card">
+                            <span class="feature-tag">SYNTAX</span>
+                            <h3>Syntax Error</h3>
+                            <p>
+                                Code violates the grammar
+                                of the programming language.
+                            </p>
+                        </article>
+
+                        <article class="feature-card">
+                            <span class="feature-tag">LOGIC</span>
+                            <h3>Logic Error</h3>
+                            <p>
+                                Code runs but produces
+                                an incorrect result.
+                            </p>
+                        </article>
+
+                        <article class="feature-card">
+                            <span class="feature-tag">RUNTIME</span>
+                            <h3>Runtime Error</h3>
+                            <p>
+                                An error occurs while
+                                the program is executing.
+                            </p>
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <div class="activity-card">
+
+                    <span class="eyebrow">
+                        ENGINEERING CHALLENGE 03
+                    </span>
+
+                    <h2>Repair the checkout function</h2>
+
+                    <div class="ticket bug-ticket">
+
+                        <span class="ticket-id">BUG-204</span>
+
+                        <span class="severity">HIGH PRIORITY</span>
+
+                        <h3>Incorrect shopping cart total</h3>
+
+                        <p>
+                            A customer purchases four items at
+                            $25 each. The application returns $29
+                            instead of the expected $100.
+                        </p>
+
+                        <p>
+                            Identify the incorrect arithmetic
+                            operator and repair the function.
+                            For this exercise, edit only the
+                            return expression.
+                        </p>
+
+                    </div>
+
+                    <div class="bug-metrics">
+
+                        <div>
+                            <span>UNIT PRICE</span>
+                            <strong>$25</strong>
+                        </div>
+
+                        <div>
+                            <span>QUANTITY</span>
+                            <strong>4</strong>
+                        </div>
+
+                        <div>
+                            <span>EXPECTED TOTAL</span>
+                            <strong class="green-text">$100</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="workspace">
+
+                        <div class="window-bar">
+
+                            <span class="window-dot red"></span>
+                            <span class="window-dot yellow"></span>
+                            <span class="window-dot green"></span>
+
+                            <span class="window-title">
+                                checkout.js
+                            </span>
+
+                        </div>
+
+                        <label for="code-editor" class="sr-only">
+                            JavaScript checkout function editor
+                        </label>
+
+                        <textarea
+                            id="code-editor"
+                            class="code-editor"
+                            rows="9"
+                            spellcheck="false"
+                            autocapitalize="off"
+                            autocomplete="off"></textarea>
+
+                    </div>
+
+                    <div class="button-group">
+
+                        <button id="run-tests"
+                                class="primary-button">
+                            ▶ Run Validation
+                        </button>
+
+                        <button id="debug-hint"
+                                class="secondary-button">
+                            Show Hint
+                        </button>
+
+                        <button id="reset-code"
+                                class="secondary-button">
+                            Reset Code
+                        </button>
+
+                    </div>
+
+                    <div class="workspace test-workspace">
+
+                        <div class="window-bar">
+                            <span class="window-title">
+                                VALIDATION CONSOLE
+                            </span>
+                        </div>
+
+                        <div id="test-output"
+                             class="terminal-output"
+                             role="log"
+                             aria-live="polite"
+                             aria-label="Code validation results"
+                             tabindex="0">
+                        </div>
+
+                    </div>
+
+                    <div id="debug-feedback"
+                         class="feedback"
+                         role="status"></div>
+
+                    <p class="small-print">
+                        This exercise uses restricted arithmetic
+                        validation rather than executing arbitrary
+                        JavaScript. It is not a general-purpose
+                        code compiler.
+                    </p>
+
+                </div>
+
+                <div class="lesson-actions">
+
+                    <button class="secondary-button" data-prev>
+                        Previous
+                    </button>
+
+                    <button class="primary-button" data-next>
+                        Continue →
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- MODULE 04 -->
+
+            <section class="lesson-panel"
+                     id="lesson-4"
+                     aria-labelledby="qa-title"
+                     hidden>
+
+                <div class="lesson-heading">
+
+                    <span class="eyebrow">
+                        MODULE 04 / RELEASE MANAGEMENT
+                    </span>
+
+                    <h1 id="qa-title" tabindex="-1">
+                        Quality Assurance & Deployment
+                    </h1>
+
+                    <p>
+                        Working software is only one
+                        part of release readiness.
+                    </p>
+
+                </div>
+
+                <div class="content-card">
+
+                    <h2>Pre-release quality standards</h2>
+
+                    <div class="feature-grid">
+
+                        <article class="feature-card">
+                            <h3>Functional Testing</h3>
+                            <p>
+                                Verify that application features
+                                meet their requirements.
+                            </p>
+                        </article>
+
+                        <article class="feature-card">
+                            <h3>Accessibility Testing</h3>
+                            <p>
+                                Verify keyboard operation,
+                                accessible labels and usable
+                                interaction patterns.
+                            </p>
+                        </article>
+
+                        <article class="feature-card">
+                            <h3>Code Review</h3>
+                            <p>
+                                Review changes for correctness,
+                                maintainability and potential risks.
+                            </p>
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <div class="activity-card">
+
+                    <span class="eyebrow">
+                        ENGINEERING CHALLENGE 04
+                    </span>
+
+                    <h2>Evaluate the release candidate</h2>
+
+                    <div class="ticket">
+
+                        <span class="ticket-id">RELEASE-301</span>
+
+                        <h3>Checkout Application v1.2</h3>
+
+                        <p>
+                            NovaOps requires every mandatory
+                            quality check below to pass before
+                            a release can be approved.
+                        </p>
+
+                    </div>
+
+                    <div class="qa-table-wrapper">
+
+                        <table class="qa-table">
+
+                            <caption>
+                                Release candidate test report
+                            </caption>
+
+                            <thead>
+                                <tr>
+                                    <th scope="col">Quality Check</th>
+                                    <th scope="col">Result</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>Checkout calculation</td>
+                                    <td><span class="result-pass">PASS</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>Mobile responsiveness</td>
+                                    <td><span class="result-pass">PASS</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>Keyboard navigation</td>
+                                    <td><span class="result-fail">FAIL</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>Form input labels</td>
+                                    <td><span class="result-fail">FAIL</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>Peer code review</td>
+                                    <td><span class="result-pass">PASS</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>Invalid input handling</td>
+                                    <td><span class="result-fail">FAIL</span></td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                    <fieldset class="question">
+
+                        <legend>
+                            Select every unresolved issue
+                            that prevents release approval.
+                        </legend>
+
+                        <label class="answer-option">
+                            <input type="checkbox" name="qa-issue"
+                                   value="checkout">
+                            Checkout calculation
+                        </label>
+
+                        <label class="answer-option">
+                            <input type="checkbox" name="qa-issue"
+                                   value="keyboard">
+                            Keyboard navigation
+                        </label>
+
+                        <label class="answer-option">
+                            <input type="checkbox" name="qa-issue"
+                                   value="labels">
+                            Missing form labels
+                        </label>
+
+                        <label class="answer-option">
+                            <input type="checkbox" name="qa-issue"
+                                   value="review">
+                            Peer code review
+                        </label>
+
+                        <label class="answer-option">
+                            <input type="checkbox" name="qa-issue"
+                                   value="validation">
+                            Invalid input handling
+                        </label>
+
+                    </fieldset>
+
+                    <fieldset class="question">
+
+                        <legend>
+                            What is your release decision?
+                        </legend>
+
+                        <label class="answer-option">
+                            <input type="radio" name="release-decision"
+                                   value="deploy">
+                            Approve deployment immediately.
+                        </label>
+
+                        <label class="answer-option">
+                            <input type="radio" name="release-decision"
+                                   value="hold">
+                            Hold deployment until all required
+                            issues are resolved and retested.
+                        </label>
+
+                    </fieldset>
+
+                    <button id="submit-qa"
+                            class="primary-button">
+                        Submit Release Decision
+                    </button>
+
+                    <div id="qa-feedback"
+                         class="feedback"
+                         role="status"></div>
+
+                    <div id="release-result"
+                         class="release-result"
+                         hidden>
+
+                        <span class="eyebrow">
+                            RELEASE MANAGEMENT DECISION
+                        </span>
+
+                        <h3>Deployment On Hold</h3>
+
+                        <p>
+                            Three unresolved issues have been
+                            identified. Return the release candidate
+                            to development for remediation and
+                            subsequent quality assurance testing.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="lesson-actions">
+
+                    <button class="secondary-button" data-prev>
+                        Previous
+                    </button>
+
+                    <button class="primary-button" data-next>
+                        Take Assessment →
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- FINAL ASSESSMENT -->
+
+            <section class="lesson-panel"
+                     id="lesson-5"
+                     aria-labelledby="assessment-title"
+                     hidden>
+
+                <div class="lesson-heading">
+
+                    <span class="eyebrow">FINAL ASSESSMENT</span>
+
+                    <h1 id="assessment-title" tabindex="-1">
+                        Engineering Knowledge Validation
+                    </h1>
+
+                    <p>
+                        Demonstrate your understanding of
+                        the engineering workflow.
+                    </p>
+
+                </div>
+
+                <div class="content-card">
+
+                    <h2>Assessment protocol</h2>
+
+                    <p>
+                        Answer all five questions.
+                        A minimum score of 80% is required.
+                        Review your feedback and retry if needed.
+                    </p>
+
+                </div>
+
+                <div id="assessment-questions"></div>
+
+                <button id="submit-assessment"
+                        class="primary-button">
+                    Submit Assessment
+                </button>
+
+                <div id="assessment-feedback"
+                     class="feedback"
+                     role="status"></div>
+
+                <button id="view-completion"
+                        class="primary-button"
+                        hidden>
+                    View Mission Results →
+                </button>
+
+                <div class="lesson-actions">
+                    <button class="secondary-button" data-prev>
+                        Previous
+                    </button>
+                </div>
+
+            </section>
+
+            <!-- COURSE COMPLETION -->
+
+            <section class="lesson-panel"
+                     id="lesson-6"
+                     aria-labelledby="completion-title"
+                     hidden>
+
+                <div class="completion-card">
+
+                    <div class="completion-symbol" aria-hidden="true">
+                        ✓
+                    </div>
+
+                    <span class="eyebrow">
+                        NOVAOPS ENGINEERING ACADEMY
+                    </span>
+
+                    <h1 id="completion-title" tabindex="-1">
+                        Mission Accomplished.
+                    </h1>
+
+                    <p>
+                        You have successfully completed
+                        the engineering training simulation.
+                    </p>
+
+                    <div class="score-display">
+
+                        <span>FINAL ASSESSMENT SCORE</span>
+
+                        <strong id="final-score">--</strong>
+
+                    </div>
+
+                    <div class="completion-skills">
+
+                        <span>✓ Development Lifecycle</span>
+                        <span>✓ Git & Version Control</span>
+                        <span>✓ Debugging & Troubleshooting</span>
+                        <span>✓ Quality Assurance</span>
+
+                    </div>
+
+                    <p id="completion-message"></p>
+
+                    <button id="review-course"
+                            class="primary-button">
+                        Review Training
+                    </button>
+
+                </div>
+
+            </section>
+
+            <div id="course-status"
+                 class="sr-only"
+                 role="status"
+                 aria-live="polite"></div>
+
+        </main>
+
+    </div>
+
+    <footer class="course-footer">
+
+        <p>
+            NOVAOPS ENGINEERING ACADEMY
+            | Developed by BraxMOV Learning Studio
+        </p>
+
+        <p>
+            Fictional software engineering simulation.
+            Instructional design portfolio demonstration.
+        </p>
+
+    </footer>
+
+</body>
+</html>

@@ -2608,3 +2608,586 @@ nav ul li a {
         transform: none;
     }
 }
+
+/* ==================================================
+   NOVAOPS ENGINEERING ACADEMY
+   BRAXMOV PORTFOLIO PROJECT
+   ================================================== */
+
+.novaops-card {
+    position: relative;
+    overflow: hidden;
+
+    border: 2px solid #171717;
+}
+
+/* PROJECT COVER */
+
+.novaops-card .novaops-cover {
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    height: auto;
+    min-height: 340px;
+
+    padding: 25px 20px 30px;
+
+    background-color: #5334d4;
+
+    background-image:
+        radial-gradient(
+            rgba(255, 255, 255, 0.18) 1px,
+            transparent 1px
+        );
+
+    background-size: 18px 18px;
+
+    border-bottom: 3px solid #171717;
+
+    overflow: hidden;
+}
+
+/* COVER HEADER */
+
+.novaops-cover-header {
+
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    position: relative;
+    z-index: 5;
+
+}
+
+.novaops-edition {
+
+    padding: 7px 10px;
+
+    background: #c8fa60;
+    color: #171717;
+
+    border: 2px solid #171717;
+    border-radius: 4px;
+
+    box-shadow: 3px 3px 0 #171717;
+
+    font-family: monospace;
+    font-size: 10px;
+    font-weight: 900;
+
+    letter-spacing: 0.5px;
+
+}
+
+.novaops-volume {
+
+    color: #ffffff;
+
+    font-family: monospace;
+    font-size: 11px;
+    font-weight: 700;
+
+}
+
+/* RETRO COMPUTER ARTWORK */
+
+.novaops-art {
+
+    position: relative;
+
+    width: 100%;
+    max-width: 290px;
+    height: 185px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 15px auto 10px;
+
+}
+
+/* ORANGE BACKGROUND CIRCLE */
+
+.novaops-orbit {
+
+    position: absolute;
+
+    width: 170px;
+    height: 170px;
+
+    background: #ffb66e;
+
+    border: 3px solid #171717;
+    border-radius: 50%;
+
+}
+
+/* DECORATIVE STARS */
+
+.novaops-star {
+
+    position: absolute;
+    z-index: 4;
+
+    font-size: 48px;
+    line-height: 1;
+
+    text-shadow: 3px 3px 0 #171717;
+
+}
+
+.novaops-star.star-one {
+
+    top: 0;
+    right: 5px;
+
+    color: #c8fa60;
+
+    transform: rotate(15deg);
+
+}
+
+.novaops-star.star-two {
+
+    bottom: 0;
+    left: 5px;
+
+    color: #ff9cca;
+
+    transform: rotate(-15deg);
+
+}
+
+/* COMPUTER FRAME */
+
+.novaops-computer {
+
+    position: relative;
+    z-index: 3;
+
+    width: 155px;
+    height: 115px;
+
+    padding: 9px;
+
+    background: #171717;
+
+    border: 3px solid #171717;
+    border-radius: 10px;
+
+    box-shadow: 10px 10px 0 #ff9cca;
+
+    transform: rotate(-10deg);
+
+    transition: transform 0.25s ease;
+
+}
+
+/* COMPUTER SCREEN */
+
+.novaops-screen {
+
+    display: grid;
+    place-items: center;
+
+    width: 100%;
+    height: 100%;
+
+    background: #c8fa60;
+    color: #171717;
+
+    border-radius: 4px;
+
+    font-family: monospace;
+    font-size: 42px;
+    font-weight: 900;
+
+}
+
+/* COMPUTER STAND */
+
+.novaops-computer-stand {
+
+    position: absolute;
+
+    bottom: -20px;
+    left: 50%;
+
+    width: 30px;
+    height: 20px;
+
+    background: #171717;
+
+    transform: translateX(-50%);
+
+}
+
+.novaops-computer-stand::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: -7px;
+    left: 50%;
+
+    width: 75px;
+    height: 10px;
+
+    background: #171717;
+
+    border-radius: 3px;
+
+    transform: translateX(-50%);
+
+}
+
+/* COVER HOVER INTERACTION */
+
+.novaops-card:hover .novaops-computer {
+
+    transform: rotate(-4deg) translateY(-5px);
+
+}
+
+/* BRAND TYPOGRAPHY */
+
+.novaops-cover-title {
+
+    position: relative;
+    z-index: 5;
+
+    color: #ffffff;
+
+    font-family: "Arial Black", Arial, sans-serif;
+
+    font-size: clamp(30px, 5vw, 48px);
+    font-weight: 900;
+
+    letter-spacing: -2px;
+    line-height: 1;
+
+    text-align: center;
+
+    margin-top: 10px;
+
+}
+
+.novaops-cover-subtitle {
+
+    position: relative;
+    z-index: 5;
+
+    color: #c8fa60;
+
+    font-family: monospace;
+
+    font-size: 11px;
+    font-weight: 900;
+
+    letter-spacing: 1px;
+
+    text-align: center;
+
+    margin-top: 14px;
+
+}
+
+/* ==================================================
+   COMPETENCY TAGS
+   ================================================== */
+
+.novaops-card .novaops-tags {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    list-style: none;
+    padding: 0;
+
+}
+
+.novaops-card .novaops-tags li {
+
+    padding: 7px 10px;
+
+    background: #c8fa60;
+    color: #171717;
+
+    border: 1px solid #171717;
+    border-radius: 4px;
+
+    font-size: 11px;
+    font-weight: 700;
+
+}
+
+.novaops-card .novaops-tags li:nth-child(5n + 2) {
+
+    background: #a8d8ff;
+
+}
+
+.novaops-card .novaops-tags li:nth-child(5n + 3) {
+
+    background: #ff9cca;
+
+}
+
+.novaops-card .novaops-tags li:nth-child(5n + 4) {
+
+    background: #ffb66e;
+
+}
+
+.novaops-card .novaops-tags li:nth-child(5n + 5) {
+
+    background: #ffe66d;
+
+}
+
+/* ==================================================
+   PROJECT STATISTICS
+   ================================================== */
+
+.novaops-card .novaops-project-stats {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 10px;
+
+    margin: 25px 0;
+
+}
+
+.novaops-card .novaops-stat {
+
+    padding: 15px 8px;
+
+    background: #c8fa60;
+    color: #171717;
+
+    border: 2px solid #171717;
+    border-radius: 6px;
+
+    box-shadow: 3px 3px 0 #171717;
+
+    text-align: center;
+
+}
+
+.novaops-card .novaops-stat:nth-child(2) {
+
+    background: #ff9cca;
+
+}
+
+.novaops-card .novaops-stat:nth-child(3) {
+
+    background: #ffb66e;
+
+}
+
+.novaops-card .novaops-stat strong {
+
+    display: block;
+
+    font-family: "Arial Black", Arial, sans-serif;
+    font-size: 26px;
+    font-weight: 900;
+
+    color: #171717;
+
+    letter-spacing: -1px;
+    line-height: 1.2;
+
+}
+
+.novaops-card .novaops-stat span {
+
+    display: block;
+
+    margin-top: 6px;
+
+    color: #171717;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    line-height: 1.4;
+
+}
+
+/* ==================================================
+   LAUNCH EXPERIENCE BUTTON
+   ================================================== */
+
+.novaops-card .novaops-launch-button {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 52px;
+
+    padding: 15px 20px;
+
+    background: #c8fa60;
+    color: #171717;
+
+    border: 2px solid #171717;
+    border-radius: 6px;
+
+    box-shadow: 4px 4px 0 #171717;
+
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 900;
+
+    text-decoration: none;
+    text-transform: uppercase;
+    text-align: center;
+
+    letter-spacing: 0.5px;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+
+}
+
+.novaops-card .novaops-launch-button:hover {
+
+    background: #5334d4;
+    color: #ffffff;
+
+    transform: translate(-2px, -2px);
+
+    box-shadow: 6px 6px 0 #171717;
+
+}
+
+.novaops-card .novaops-launch-button:active {
+
+    transform: translate(2px, 2px);
+
+    box-shadow: 2px 2px 0 #171717;
+
+}
+
+.novaops-card .novaops-launch-button:focus-visible {
+
+    outline: 3px solid #5334d4;
+    outline-offset: 5px;
+
+    box-shadow: 0 0 0 4px #ffffff;
+
+}
+
+/* ==================================================
+   MOBILE RESPONSIVENESS
+   ================================================== */
+
+@media (max-width: 480px) {
+
+    .novaops-card .novaops-cover {
+
+        min-height: 300px;
+
+        padding: 20px 15px;
+
+    }
+
+    .novaops-art {
+
+        height: 165px;
+
+    }
+
+    .novaops-orbit {
+
+        width: 145px;
+        height: 145px;
+
+    }
+
+    .novaops-computer {
+
+        width: 135px;
+        height: 100px;
+
+    }
+
+    .novaops-screen {
+
+        font-size: 35px;
+
+    }
+
+    .novaops-card .novaops-stat strong {
+
+        font-size: 21px;
+
+    }
+
+    .novaops-card .novaops-stat span {
+
+        font-size: 9px;
+
+    }
+
+    .novaops-card .novaops-launch-button {
+
+        font-size: 11px;
+
+    }
+
+}
+
+/* ACCESSIBILITY — REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .novaops-card .novaops-computer,
+    .novaops-card .novaops-launch-button {
+
+        transition: none;
+
+    }
+
+    .novaops-card:hover .novaops-computer {
+
+        transform: rotate(-10deg);
+
+    }
+
+    .novaops-card .novaops-launch-button:hover,
+    .novaops-card .novaops-launch-button:active {
+
+        transform: none;
+
+    }
+
+}
+
+/* END NOVAOPS PORTFOLIO PROJECT */
