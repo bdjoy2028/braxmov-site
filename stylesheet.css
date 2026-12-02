@@ -2439,3 +2439,172 @@ nav ul li a {
     font-size: 12px !important;
     white-space: nowrap !important;
 }
+
+/* ======================================
+   MAISON BELLE PORTFOLIO PROJECT
+   ====================================== */
+
+.maison-belle-card {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #d4af37;
+}
+
+.maison-belle-card .maison-belle-cover {
+    min-height: 300px;
+    padding: 35px 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background: radial-gradient(
+        ellipse at top left,
+        #a34b65,
+        #501629 55%,
+        #35101f
+    );
+
+    color: #f1d98b;
+    text-align: center;
+    border-bottom: 3px solid #d4af37;
+}
+
+.maison-belle-card .mb-cover-monogram {
+    display: grid;
+    place-items: center;
+
+    width: 95px;
+    height: 95px;
+
+    border: 3px double #d4af37;
+    border-radius: 50%;
+
+    font-family: Georgia, serif;
+    font-size: 40px;
+    font-style: italic;
+
+    color: #f1d98b;
+    margin-bottom: 22px;
+
+    box-shadow:
+        0 0 0 8px rgba(212, 175, 55, 0.07),
+        0 0 35px rgba(212, 175, 55, 0.12);
+}
+
+.maison-belle-card .mb-cover-title {
+    font-family: Georgia, serif;
+    font-size: clamp(22px, 3vw, 32px);
+    letter-spacing: 5px;
+    line-height: 1.4;
+    color: #f1d98b;
+}
+
+.maison-belle-card .mb-cover-subtitle {
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #ffffff;
+    margin-top: 8px;
+}
+
+.maison-belle-card .mb-cover-divider {
+    width: 65px;
+    height: 1px;
+    background: #d4af37;
+    margin: 20px auto;
+}
+
+.maison-belle-card .maison-belle-cover p {
+    color: #f1d98b;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 15px;
+    margin: 0;
+}
+
+/* PROJECT STATISTICS */
+
+.maison-belle-card .mb-project-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+
+    padding: 20px 0;
+    margin: 20px 0;
+
+    border-top: 1px solid rgba(212, 175, 55, 0.4);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.4);
+}
+
+.maison-belle-card .mb-project-stats div {
+    text-align: center;
+}
+
+.maison-belle-card .mb-project-stats strong {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    color: inherit;
+}
+
+.maison-belle-card .mb-project-stats span {
+    display: block;
+    font-size: 11px;
+    margin-top: 5px;
+    line-height: 1.5;
+}
+
+/* INTERACTIVE LAUNCH BUTTON */
+
+.maison-belle-card .mb-launch-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    min-height: 48px;
+    padding: 14px 20px;
+
+    background: #722f37;
+    color: #ffffff;
+
+    border: 1px solid #d4af37;
+    border-radius: 8px;
+
+    text-decoration: none;
+    font-weight: 600;
+    text-align: center;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.maison-belle-card .mb-launch-button:hover {
+    background: #501629;
+    color: #f1d98b;
+    transform: translateY(-2px);
+}
+
+.maison-belle-card .mb-launch-button:focus-visible {
+    outline: 3px solid #d4af37;
+    outline-offset: 4px;
+}
+
+@media (max-width: 480px) {
+    .maison-belle-card .mb-project-stats strong {
+        font-size: 18px;
+    }
+
+    .maison-belle-card .maison-belle-cover {
+        min-height: 260px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .maison-belle-card .mb-launch-button {
+        transition: none;
+        transform: none;
+    }
+}
